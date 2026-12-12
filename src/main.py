@@ -4,6 +4,8 @@ from voxel_world import VoxelWorld
 from terrain_generator import TerrainGenerator
 import random
 
+CHUNK_RADIUS = 3  # Number of chunks to generate in each direction from the origin
+
 app = Ursina()
 
 window.title = 'Astrosol'
@@ -12,7 +14,10 @@ window.exit_button.visible = False
 
 world = VoxelWorld()
 generator = TerrainGenerator(base_height=32)
-world.generate_chunk(0, 0, generator)
+
+for cx in range(-CHUNK_RADIUS, CHUNK_RADIUS + 1):
+    for cz in range(-CHUNK_RADIUS, CHUNK_RADIUS + 1):
+        world.generate_chunk(cx, cz, generator)
 
 spawn_x, spawn_z = 8, 8
 spawn_y = generator.get_height(spawn_x, spawn_z) + 2
