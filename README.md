@@ -44,6 +44,11 @@ The environment itself is the primary early threat (radiation, temperature, oxyg
 The game is built in Python using Ursina on Panda3D. Performance-critical systems (terrain generation, chunk meshing, heavy simulation) are offloaded to C++ modules. The world streams in chunks. Saves contain player state, inventory energy, research progress, suit configuration, and explored chunk data. A single rolling autosave runs periodically alongside manual saves.
 
 
+# *Development Notes*
+
+*Portions of this project were assisted by AI tools. All final code, design decisions, and copyright are owned by JakeSublime.*
+
+
 # License
 
 *Copyright (c) 2026 JakeSublime*
