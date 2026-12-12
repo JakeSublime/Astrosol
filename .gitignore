@@ -4,5 +4,8 @@
 
 # Virtual Environment stuff that shouldnt be included within the repo
 venv/
+
+
+# Caching that is not necessary for the final product
 __pycache__/
 *.pyc
