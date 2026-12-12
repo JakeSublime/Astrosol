@@ -5,6 +5,8 @@
 # Virtual Environment stuff that shouldnt be included within the repo
 venv/
 
+# Test files that arent ewntire necessary to push to the repo
+test/
 
 # Caching that is not necessary for the final product
 __pycache__/
