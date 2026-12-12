@@ -1,2 +1,8 @@
-# Draw.io / diagrams.net backup files
+
+# Draw.io / diagrams.net backup files that are unnecessary to push to the repo
 *.bkp
+
+# Virtual Environment stuff that shouldnt be included within the repo
+venv/
+__pycache__/
+*.pyc
